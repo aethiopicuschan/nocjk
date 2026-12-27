@@ -4,7 +4,7 @@ version: 2
 project_name: nocjk
 
 builds:
-  - main: .
+  - main: ./cmd/nocjk
     env:
       - CGO_ENABLED=0
     goos: [linux, darwin, windows]
