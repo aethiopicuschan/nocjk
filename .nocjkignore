@@ -1,0 +1,2 @@
+# Test fixtures intentionally contain CJK text.
+pkg/nocjk/nocjk_test.go

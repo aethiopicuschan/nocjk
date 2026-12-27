@@ -54,8 +54,8 @@ You can define ignore rules using a `.nocjkignore` file in your project root. Th
 ### Installation
 
 ```sh
-# Install the latest release
-go install github.com/aethiopicuschan/nocjk@latest
+# Install from Go
+go install github.com/aethiopicuschan/nocjk/cmd/nocjk@v1
 
 # Install from homebrew
 brew tap aethiopicuschan/tap
